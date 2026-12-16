@@ -5,7 +5,7 @@
 <h1 align="center">Plain</h1>
 
 <p align="center">
-  AI that runs on your Mac, made simple.<br>
+  AI models on your Mac, made simple.<br>
   <b>Chat, or let an agent work in a folder. Private, offline, free.</b>
 </p>
 
@@ -38,15 +38,17 @@ Plain is the opposite:
 
 ## Start in three steps
 
-1. **Open Plain.** It checks what your Mac can do.
+1. **Open Plain.** It checks what your Mac can do. (Settings → General → *Show Again* brings this
+   back any time.)
 2. **Choose a model.** One that runs well on your Mac is preselected. Models you already have from
    other apps show up too.
 3. **Choose what it should do:** *Chat* for questions, writing and ideas, or *Agent* to let it work
    with files in a folder.
 
 <p align="center">
-  <img src="screenshots/welcome-model.png" width="49%" alt="Choosing a model">
-  <img src="screenshots/welcome-mode.png" width="49%" alt="Choosing Chat or Agent">
+  <img src="screenshots/welcome.png" width="32%" alt="Welcome to Plain">
+  <img src="screenshots/welcome-model.png" width="32%" alt="Choosing a model">
+  <img src="screenshots/welcome-mode.png" width="32%" alt="Choosing Chat or Agent">
 </p>
 
 ## Chat
