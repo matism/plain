@@ -14,7 +14,8 @@
 </p>
 
 <p align="center">
-  <sub>Opens <code>Plain.dmg</code>: drag Plain into Applications and open it.</sub>
+  <sub>Opens <code>Plain.dmg</code>: drag Plain into Applications and open it.<br>
+  Plain then downloads an AI model for your Mac (2 to 20 GB, once), so plan a few minutes.</sub>
 </p>
 
 <p align="center">
