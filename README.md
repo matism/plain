@@ -39,7 +39,7 @@ Plain is the opposite:
 
 ## Start in three steps
 
-1. **Open Plain.** It checks what your Mac can do. (Settings → General → *Show Again* brings this
+1. **Open Plain.** It checks what your Mac can do. (Help → *Welcome to Plain* brings this
    back any time.)
 2. **Choose a model.** One that runs well on your Mac is preselected. Models you already have from
    other apps show up too.
