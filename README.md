@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="icon.png" width="128" alt="Plain icon">
+  <img src=".github/readme/icon.png" width="128" alt="Plain icon">
 </p>
 
 <h1 align="center">Plain</h1>
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/matism/plain/releases/latest/download/Plain.dmg"><img src="download.svg" width="300" alt="Download Plain for macOS"></a>
+  <a href="https://github.com/matism/plain/releases/latest/download/Plain.dmg"><img src=".github/readme/download.svg" width="300" alt="Download Plain for macOS"></a>
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="screenshots/chat.png" width="90%" alt="A chat in Plain">
+  <img src=".github/readme/screenshots/chat.png" width="90%" alt="A chat in Plain">
 </p>
 
 ---
@@ -46,9 +46,9 @@ Plain is the opposite:
    with files in a folder.
 
 <p align="center">
-  <img src="screenshots/welcome.png" width="32%" alt="Welcome to Plain">
-  <img src="screenshots/welcome-model.png" width="32%" alt="Choosing a model">
-  <img src="screenshots/welcome-mode.png" width="32%" alt="Choosing Chat or Agent">
+  <img src=".github/readme/screenshots/welcome.png" width="32%" alt="Welcome to Plain">
+  <img src=".github/readme/screenshots/welcome-model.png" width="32%" alt="Choosing a model">
+  <img src=".github/readme/screenshots/welcome-mode.png" width="32%" alt="Choosing Chat or Agent">
 </p>
 
 ## Chat
@@ -73,7 +73,7 @@ It works in a sandbox and asks before anything leaves its folder:
 - **Background commands** an agent started stop when you quit. Plain asks first.
 
 <p align="center">
-  <img src="screenshots/agent.png" width="90%" alt="An agent asking to reach a website">
+  <img src=".github/readme/screenshots/agent.png" width="90%" alt="An agent asking to reach a website">
 </p>
 
 ## Requirements
