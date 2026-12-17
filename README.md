@@ -34,6 +34,7 @@ Plain is the opposite:
 - **Pick a model, start talking.** Plain suggests one that fits your Mac and downloads it.
 - **Nothing keeps running.** Close the window and Plain quits, together with everything it started.
 - **Nothing leaves your Mac** unless you say so. No account, no cloud, no tracking.
+  [How Plain makes sure of that](HOW-IT-WORKS.md).
 - **Numbers stay out of the way.** Tokens, speed and memory are one click away, not on screen.
 
 ## Start in three steps
@@ -72,8 +73,20 @@ It works in a sandbox and asks before anything leaves its folder:
   local network.
 - **Background commands** an agent started stop when you quit. Plain asks first.
 
+How the sandbox works, what goes online and what never does: [How Plain works](HOW-IT-WORKS.md).
+
 <p align="center">
   <img src=".github/readme/screenshots/agent.png" width="90%" alt="An agent asking to reach a website">
+</p>
+
+## Models
+
+Plain shows which models run well on your Mac and downloads them for you, from Hugging Face. Filter
+by how well they fit, size, use or maker, sort by what's trending or most downloaded, or paste a link
+to a model you found on huggingface.co. Models you already have from other apps show up too.
+
+<p align="center">
+  <img src=".github/readme/screenshots/models.png" width="90%" alt="Choosing a model in Plain">
 </p>
 
 ## Requirements
